@@ -1,0 +1,6 @@
+{
+  "name": "iOS Notes",
+  "description": "An iOS-styled premium Notes application for Android. Features real-time offline editing, multiple premium themes, and real-time cloud sync to GitHub Gists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
